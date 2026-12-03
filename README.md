@@ -15,11 +15,17 @@
 
 ### About me
 
-I'm a technology enthusiast who enjoys understanding how things work and finding better ways to solve problems.
+I'm a technology enthusiast who enjoys understanding how things work, exploring new ideas and finding better ways to solve problems.
 
-My work involves technical support, system integrations and developing new solutions. I'm especially interested in software development, automation and using AI to build practical tools and improve the way I develop software.
+My experience in IT has given me a strong interest in system integrations, automation and software development. I enjoy working through technical challenges, connecting different systems and turning ideas into practical solutions.
 
-Currently studying Information Systems and always exploring new ways to turn ideas into working solutions.
+I'm particularly interested in how AI is changing the way we develop software. I use AI as a tool to explore possibilities, improve my development process and bring new ideas to life. For me, technology is not just about writing code, but about understanding real problems and finding meaningful ways to solve them.
+
+Currently studying Information Systems, I'm constantly learning, experimenting with new technologies and developing projects that challenge me to grow both technically and professionally.
+
+I believe the best way to learn is by building, making mistakes and improving along the way.
+
+Always curious about what's possible and excited about what comes next.
 
 ### Technologies & Tools
 
