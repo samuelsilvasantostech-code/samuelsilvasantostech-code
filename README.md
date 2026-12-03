@@ -1,5 +1,5 @@
 
-<h1 align="center">Samuel Silva</h1>
+# Samuel Silva
 
 <p align="center">
   IT Analyst · Software Development · Integrations · AI
@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://site-samuel-rosy.vercel.app/">Website</a>
-  &nbsp;·&nbsp;
+  ·
   <a href="https://github.com/samuelsilvasantostech-code">GitHub</a>
 </p>
 
@@ -17,19 +17,22 @@
 
 I'm a technology enthusiast who enjoys understanding how things work and finding better ways to solve problems.
 
-My work involves technical support, system integrations and developing new solutions. I'm especially interested in software development, automation and the practical use of AI to build useful tools.
+My work involves technical support, system integrations and developing new solutions. I'm especially interested in software development, automation and using AI to build practical tools and improve the way I develop software.
 
 Currently studying Information Systems and always exploring new ways to turn ideas into working solutions.
 
 ### Technologies & Tools
 
 <p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/APIs-005571?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Assisted_Development-8A2BE2?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
@@ -62,11 +65,7 @@ Currently studying Information Systems and always exploring new ways to turn ide
   </tr>
 </table>
 
-### Other Projects
 
-- [ASA Integration](https://github.com/samuelsilvasantostech-code/Asa_integracao) — Integration with ASA Saúde.
-- [Kentro Academy](https://github.com/samuelsilvasantostech-code/Kentro_academy) — TypeScript project.
-  
 ---
 
 <p align="center">
